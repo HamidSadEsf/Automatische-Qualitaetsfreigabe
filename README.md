@@ -5,7 +5,7 @@
 
 **Automating GMP Compliance for Medical Cannabis Production**
 
-This case study showcases the end-to-end development of an AI-powered quality release automation system for medical cannabis batch records. As a **Senior Technical Product Manager**, I led the strategic vision, technical architecture, and user experience design to deliver a solution that reduces manual review time by 70% while maintaining regulatory compliance.
+This case study showcases the end-to-end development of an AI-powered quality release automation system for medical cannabis batch records.
 
 ## 📋 The Problem Space
 
