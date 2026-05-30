@@ -1,6 +1,5 @@
 # 🚀 Quality Release Automation System for Medical Cannabis Production
 
-*A Product Management Case Study Demonstrating Technical Leadership & User-Centric Design*
 
 ## 🎯 Project Vision
 
